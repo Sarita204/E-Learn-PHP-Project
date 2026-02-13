@@ -1,0 +1,60 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>online university</title>
+<link href="modular/css/main.css" rel="stylesheet" type="text/css" />
+</head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>online university </title>
+<link href="modular/css/main.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="index">	
+<div id="user-menu-wrapper">
+<div id="user-menu" class="content">
+<ul id="header-menu">
+<li class="first"><a id="header-signin" href="staffhome.html">HOME</a></li>
+</ul></div>
+</div>
+<div id="header-wrapper">
+<div id="header" class="content">
+<div class="logo">
+<a href="/"><img id="header-logo" alt="My Store" src="../images/logo.png" /></a>
+</div>
+<div align="center"><font color="#CC0099"><strong><h1>online university</h1></strong></font></div>
+</div>
+<form id="form1" name="form1" method="post" action="attenaction.php">
+<div align="center">
+<P><font color="#CC0099" size="+1"><strong>ENTER STUDENT ATTENDANCE</strong></font></P>
+  <table width="766" height="130" border="1" bgcolor="#84FFFF">
+    <tr>
+      <td width="203"><label>Date</label></td>
+      <td width="177"><label>Reg id</label></td>
+      <td width="203"><label>Student name</label></td>
+      <td width="155">Attendance</td>
+    </tr>
+    <tr>
+      <td><input type="text" name="date" id="date" /></td>
+      <td><input type="text" name="reg" id="reg" /></td>
+      <td><input type="text" name="name" id="name" /></td>
+      <td><p>
+        <label>
+          <input type="radio" name="atten" value="present" id="atten_0" />
+          present</label>
+        <br />
+        <label>
+          <input type="radio" name="atten" value="absent" id="atten_1" />
+          absent</label>
+        <br />
+      </p></td>
+    </tr>
+  </table></div>
+  <div align="center"><p>
+    <input type="submit" name="submit" value="Submit"> 
+    &nbsp;
+<input type="reset" name="reset" value="Reset"> &nbsp;
+<input type="button" name="cancel" value="Cancel" onclick="history.back()";></p></div>
+  <a href="view_student.php">View student Details</a>
+</form>
+</body>
+</html>

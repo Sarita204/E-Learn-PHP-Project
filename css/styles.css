@@ -1,0 +1,71 @@
+A.abroad IMG
+{
+BORDER-COLOR: black;
+}
+
+A.abroad:hover IMG
+{
+BORDER-COLOR: red;
+}
+
+#titleDiv{
+    background-color: #01bad6;
+    color: #000000;
+    font-family: Bookman Antiqua;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center; 
+}
+
+#contentTable{
+    border: 0;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: Bookman Antiqua;
+    font-size: 16px;
+    text-align: center;
+}
+
+.odd-row{
+    background-color: #ffffff;
+    color: #000000;    
+}
+
+.even-row{
+    background-color: #85e2f1; 
+    color: #000000;
+}
+
+.descriptionCell {
+    text-align: left;
+    vertical-align: top;
+}
+
+.controlCell {
+    text-align: left;
+    vertical-align: top;
+}
+
+.mandatory {
+    color:#c00000;
+    font-weight:bold;
+}
+
+.note {
+    font-size: 12px;
+    font-weight:bold;    
+}
+
+body {
+	background-color:#85e2f1;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+}
+
+textarea{
+    width:210px;
+    height:50px;
+}

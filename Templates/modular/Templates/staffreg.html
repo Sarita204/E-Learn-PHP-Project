@@ -1,0 +1,114 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<link href="modular/css/main.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="Register">	
+<div id="user-menu-wrapper">
+<div id="user-menu" class="content">
+<ul id="header-menu">
+<li class="first"><a id="header-signin" href="login.html">Sign In</a></li>
+</ul></div>
+</div>
+<div id="header-wrapper">
+<div id="header" class="content">
+<div class="logo">
+<a href="/"><img id="header-logo" alt="My Store" src="../images/logo.png" /></a>
+</div>
+<div align="center"><font color="#CC0099"><strong><h1>ONLINE UNIVERSITY</h1></strong></font></div>
+</div>
+</div>
+<div align="center">
+  <p><font color="#CC0066" size="+1"><strong>STAFF REGISTRATION FORM</strong></font></p>
+  <form id="sreg" name="sreg" method="post" action="staffreg.php">
+    <p>&nbsp;</p>
+      <table width="779" height="475" border="0" bgcolor="#CCCCFF">
+        <tr>
+          <td width="160"><label>Staff ID:</label></td>
+          <td width="287"><input type="text" name="id" id="id" /></td>
+          <td width="318" rowspan="7"><img src="../images/staff_reg.jpg" width="500" height="359" alt="staff" /></td>
+        </tr>
+        <tr>
+          <td><label>Staff Name:</label></td>
+          <td><input type="text" name="sname" id="sname" /></td>
+        </tr>
+        <tr>
+          <td><label>Password</label></td>
+          <td><input type="password" name="pass" id="pass" /></td>
+        </tr>
+        <tr>
+          <td><label>Qualification:</label></td>
+          <td><input type="text" name="qual" id="qual" /></td>
+        </tr>
+        <tr>
+          <td><label>Department:</label></td>
+          <td><p>
+            <label>
+              <input type="checkbox" name="department" value="IT" id="department_0" />
+              IT</label>
+            <br />
+            <label>
+              <input type="checkbox" name="department" value="CSE" id="department_1" />
+              CSE</label>
+            <br />
+            <label>
+              <input type="checkbox" name="department" value="ECE" id="department_2" />
+              ECE</label>
+            <br />
+            <label>
+              <input type="checkbox" name="department" value="EEE" id="department_3" />
+              EEE</label>
+            <br />
+            <label>
+              <input type="checkbox" name="department" value="OTHERS" id="department_4" />
+              OTHERS</label>
+            <br />
+          </p></td>
+        </tr>
+        <tr>
+          <td>Gender:</td>
+          <td><p>
+            <label>
+              <input type="radio" name="gender" value="Female" id="gender_0" />
+              Female</label>
+            <br />
+            <label>
+              <input type="radio" name="gender" value="Male" id="gender_1" />
+              Male</label>
+            <br />
+          </p></td>
+        </tr>
+        <tr>
+          <td><label>Date of Birth:</label></td>
+          <td><input type="text" name="dob" id="dob" /></td>
+        </tr>
+        <tr>
+          <td><label>Contact No:</label></td>
+          <td><input type="text" name="contact" id="contact" /></td>
+        </tr>
+        <tr>
+          <td height="35"><label>Email ID: </label></td>
+          <td><input type="text" name="email" id="email" /></td>
+        </tr>
+        <tr>
+          <td><label>Address: </label></td>
+          <td><textarea name="address" id="address" cols="45" rows="5"></textarea></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><div align="center"><font color="#00FF00">
+            <input type="submit" name="submit" value="Submit" />
+            &nbsp;
+            <input type="button" name="cancel" value="Cancel" onclick="history.back()"; />
+          </font></div></td>
+        </tr>
+      </table>
+      <p>&nbsp;</p>
+    
+  </form>
+  <p>&nbsp;</p>
+<body>
+</body>
+</html>
